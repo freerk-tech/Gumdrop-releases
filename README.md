@@ -28,6 +28,6 @@ What an update is checked against: its SHA-256 must match the release's `Gumdrop
 ## Good to know
 
 - It only reads iRacing's live data on your PC. No iRacing login, nothing about you is sent anywhere. The only thing it asks the internet for is this page's list of releases (and a new version, when you click Update now); you can switch that off with **Check for updates** at the bottom left.
-- Reports are saved in `%APPDATA%\Gumdrop`.
+- Reports are saved in `%APPDATA%\Gumdrop`. Of the other cars a report keeps the car number, lap times and result, never a name.
 - Right after a race the iRating change is an estimate (marked `~`). The real iRating and Safety Rating fill in when you join another session in the same licence category between 2 minutes and 36 hours later, with Gumdrop running.
 - The live data doesn't say which split you were in, so the report doesn't either.
